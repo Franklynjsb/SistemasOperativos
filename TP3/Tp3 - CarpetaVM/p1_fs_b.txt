@@ -1,0 +1,40 @@
+Filesystem volume name:   TP3_B
+Last mounted on:          <not available>
+Filesystem UUID:          33ce69d7-e445-4bd0-a1d1-6aaf2f783051
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      ext_attr resize_inode dir_index filetype sparse_super large_file
+Filesystem flags:         signed_directory_hash 
+Default mount options:    user_xattr acl
+Filesystem state:         clean
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              184
+Block count:              720
+Reserved block count:     36
+Overhead clusters:        27
+Free blocks:              683
+Free inodes:              173
+First block:              0
+Block size:               2048
+Fragment size:            2048
+Blocks per group:         16384
+Fragments per group:      16384
+Inodes per group:         184
+Inode blocks per group:   23
+Filesystem created:       Tue Dec  8 16:28:43 2026
+Last mount time:          n/a
+Last write time:          Tue Dec  8 16:28:43 2026
+Mount count:              0
+Maximum mount count:      -1
+Last checked:             Tue Dec  8 16:28:43 2026
+Check interval:           0 (<none>)
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:	          256
+Required extra isize:     32
+Desired extra isize:      32
+Default directory hash:   half_md4
+Directory Hash Seed:      56c8bc62-4f86-4950-8d9b-107a20ce1b63
+
